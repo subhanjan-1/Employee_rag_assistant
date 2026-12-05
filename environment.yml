@@ -1,0 +1,16 @@
+name: northstar-rag-assignment
+channels: [conda-forge]
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - langchain
+      - langchain-core
+      - langchain-community
+      - langchain-google-genai
+      - langchain-chroma
+      - chromadb
+      - python-dotenv
+      - pydantic
+      - pytest
+      # Optional pgvector: langchain-postgres, psycopg[binary], pgvector

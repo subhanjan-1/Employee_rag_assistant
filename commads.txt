@@ -1,0 +1,2 @@
+PS C:\SUBHANJAN SAHA\northstar_employee_knowledge_assistant_course_pack\src\northstar_assistant> python app.py
+python -m streamlit run streamlit_app.py    

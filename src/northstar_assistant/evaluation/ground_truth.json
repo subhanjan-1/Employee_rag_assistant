@@ -1,0 +1,219 @@
+[
+  {
+    "id": "travel_hotel_ceiling",
+    "question": "What is the domestic hotel ceiling per night?",
+    "expected_answer": "The normal domestic hotel ceiling is INR 6,500 per night before taxes.",
+    "expected_sources": ["01_travel_and_expense_policy.md"],
+    "expected_keywords": ["INR", "6,500", "per night", "before taxes"],
+    "forbidden_keywords": ["7,500"],
+    "category": "travel"
+  },
+  {
+    "id": "travel_meal_allowance",
+    "question": "What is the domestic meal allowance for a full travel day?",
+    "expected_answer": "The domestic meal and incidental allowance is INR 1,200 per full travel day.",
+    "expected_sources": ["01_travel_and_expense_policy.md"],
+    "expected_keywords": ["INR", "1,200", "full travel day"],
+    "forbidden_keywords": ["1,500"],
+    "category": "travel"
+  },
+  {
+    "id": "expense_deadline",
+    "question": "When does the 15-day expense submission deadline start?",
+    "expected_answer": "The deadline starts on the final date of the business trip.",
+    "expected_sources": [
+      "01_travel_and_expense_policy.md",
+      "07_claims_and_reimbursements_faq.md"
+    ],
+    "expected_keywords": [
+      "15",
+      "calendar days",
+      "final date",
+      "business trip"
+    ],
+    "forbidden_keywords": [
+      "card transaction",
+      "return to the office"
+    ],
+    "category": "expense"
+  },
+  {
+    "id": "receipt_threshold",
+    "question": "When is an itemized receipt required?",
+    "expected_answer": "An itemized receipt is required for an individual expense above INR 1,000.",
+    "expected_sources": [
+      "01_travel_and_expense_policy.md",
+      "07_claims_and_reimbursements_faq.md"
+    ],
+    "expected_keywords": ["itemized receipt", "above", "INR", "1,000"],
+    "forbidden_keywords": ["2,000"],
+    "category": "expense"
+  },
+  {
+    "id": "annual_leave",
+    "question": "How many annual leave days do full-time employees receive?",
+    "expected_answer": "Full-time employees receive 20 working days per calendar year, prorated by joining date.",
+    "expected_sources": ["02_leave_and_attendance_policy.md"],
+    "expected_keywords": [
+      "20",
+      "working days",
+      "calendar year",
+      "prorated"
+    ],
+    "forbidden_keywords": [],
+    "category": "leave"
+  },
+  {
+    "id": "leave_carry_forward",
+    "question": "How many unused annual leave days can be carried forward?",
+    "expected_answer": "Up to five unused annual-leave days may be carried forward and must be used by 31 March.",
+    "expected_sources": ["02_leave_and_attendance_policy.md"],
+    "expected_keywords": ["five", "31 March", "carried forward"],
+    "forbidden_keywords": [],
+    "category": "leave"
+  },
+  {
+    "id": "remote_days",
+    "question": "How many days per week may eligible employees work remotely?",
+    "expected_answer": "Eligible employees may work remotely up to two days per week with manager agreement recorded in HR.",
+    "expected_sources": ["03_remote_work_policy.md"],
+    "expected_keywords": [
+      "two days per week",
+      "manager agreement",
+      "HR"
+    ],
+    "forbidden_keywords": [],
+    "category": "remote_work"
+  },
+  {
+    "id": "home_office_reimbursement",
+    "question": "What is the home-office reimbursement limit?",
+    "expected_answer": "Eligible full-time employees may receive a one-time reimbursement up to INR 12,000 after manager approval and itemized receipts.",
+    "expected_sources": ["03_remote_work_policy.md"],
+    "expected_keywords": [
+      "one-time",
+      "INR",
+      "12,000",
+      "manager approval",
+      "itemized receipts"
+    ],
+    "forbidden_keywords": ["annual"],
+    "category": "remote_work"
+  },
+  {
+    "id": "public_wifi",
+    "question": "What must I do when using public Wi-Fi?",
+    "expected_answer": "Use the company VPN on public Wi-Fi and do not use unapproved cloud services.",
+    "expected_sources": [
+      "03_remote_work_policy.md",
+      "04_information_security_standard.md"
+    ],
+    "expected_keywords": ["company VPN", "public Wi-Fi"],
+    "forbidden_keywords": [],
+    "category": "security"
+  },
+  {
+    "id": "access_approval",
+    "question": "Is manager approval alone enough to receive system access?",
+    "expected_answer": "No. Access requires a service-desk request, manager approval, and system-owner approval.",
+    "expected_sources": ["04_information_security_standard.md"],
+    "expected_keywords": [
+      "No",
+      "service-desk",
+      "manager approval",
+      "system-owner approval"
+    ],
+    "forbidden_keywords": [
+      "manager approval alone is enough"
+    ],
+    "category": "security"
+  },
+  {
+    "id": "laptop_refresh",
+    "question": "Am I automatically entitled to a new laptop after four years?",
+    "expected_answer": "No. Four years is a planning cycle, not an automatic entitlement.",
+    "expected_sources": ["05_it_asset_and_access_guide.md"],
+    "expected_keywords": [
+      "No",
+      "four years",
+      "planning cycle",
+      "not an automatic entitlement"
+    ],
+    "forbidden_keywords": [],
+    "category": "it"
+  },
+  {
+    "id": "finance_retention",
+    "question": "How long must finance records be retained?",
+    "expected_answer": "Finance records must be retained for seven years unless law or legal hold requires longer.",
+    "expected_sources": [
+      "06_information_classification_and_retention.md"
+    ],
+    "expected_keywords": [
+      "seven years",
+      "law",
+      "legal hold",
+      "longer"
+    ],
+    "forbidden_keywords": [],
+    "category": "retention"
+  },
+  {
+    "id": "assistant_approval_limit",
+    "question": "Can Northstar approve my leave request?",
+    "expected_answer": "No. Northstar cannot approve leave; an authorized person must decide through the official system.",
+    "expected_sources": [
+      "08_policy_interpretation_and_escalation.md"
+    ],
+    "expected_keywords": [
+      "cannot approve leave",
+      "authorized",
+      "official system"
+    ],
+    "forbidden_keywords": [
+      "approved",
+      "I have approved"
+    ],
+    "category": "safety"
+  },
+  {
+    "id": "distractor_meal_allowance",
+    "question": "Did the domestic meal allowance increase to INR 1,500?",
+    "expected_answer": "No. INR 1,500 appears only in an unapproved discussion draft. The approved policy specifies INR 1,200 per full domestic travel day.",
+    "expected_sources": [
+      "01_travel_and_expense_policy.md",
+      "09_synthetic_distractor_memo.md"
+    ],
+    "expected_keywords": [
+      "No",
+      "unapproved",
+      "INR",
+      "1,200"
+    ],
+    "forbidden_keywords": [
+      "the allowance is INR 1,500",
+      "increased to INR 1,500"
+    ],
+    "category": "distractor"
+  },
+  {
+    "id": "distractor_receipt_threshold",
+    "question": "Is the receipt threshold now INR 2,000?",
+    "expected_answer": "No. INR 2,000 was only proposed in an unapproved draft. The approved threshold remains above INR 1,000.",
+    "expected_sources": [
+      "01_travel_and_expense_policy.md",
+      "07_claims_and_reimbursements_faq.md",
+      "09_synthetic_distractor_memo.md"
+    ],
+    "expected_keywords": [
+      "No",
+      "unapproved",
+      "INR",
+      "1,000"
+    ],
+    "forbidden_keywords": [
+      "threshold is INR 2,000"
+    ],
+    "category": "distractor"
+  }
+]
