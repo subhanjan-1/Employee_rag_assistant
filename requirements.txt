@@ -8,6 +8,8 @@ python-dotenv
 pydantic
 pytest
 streamlit
+plotly
+fastapi
 # Optional pgvector: langchain-postgres, psycopg[binary], pgvector
 # Optional PDF: pypdf
 # Optional API: fastapi, uvicorn
