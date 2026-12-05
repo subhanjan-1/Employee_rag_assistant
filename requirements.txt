@@ -10,6 +10,7 @@ pytest
 streamlit
 plotly
 fastapi
+uvicorn
 # Optional pgvector: langchain-postgres, psycopg[binary], pgvector
 # Optional PDF: pypdf
 # Optional API: fastapi, uvicorn
