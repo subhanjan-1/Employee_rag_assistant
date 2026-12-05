@@ -7,6 +7,7 @@ chromadb
 python-dotenv
 pydantic
 pytest
+streamlit
 # Optional pgvector: langchain-postgres, psycopg[binary], pgvector
 # Optional PDF: pypdf
 # Optional API: fastapi, uvicorn
