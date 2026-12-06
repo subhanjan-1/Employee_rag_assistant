@@ -11,6 +11,7 @@ streamlit
 plotly
 fastapi
 uvicorn
+rouge-score
 # Optional pgvector: langchain-postgres, psycopg[binary], pgvector
 # Optional PDF: pypdf
 # Optional API: fastapi, uvicorn
