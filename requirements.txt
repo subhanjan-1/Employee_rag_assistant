@@ -12,7 +12,7 @@ plotly
 fastapi
 uvicorn
 rouge-score
-sklearn
+scikit-learn
 # Optional pgvector: langchain-postgres, psycopg[binary], pgvector
 # Optional PDF: pypdf
 # Optional API: fastapi, uvicorn
