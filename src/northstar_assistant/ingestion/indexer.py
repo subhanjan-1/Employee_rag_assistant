@@ -58,3 +58,11 @@ def ingest(
     )
 
     return len(chunks)
+if __name__ == "__main__":
+        settings = Settings()
+    
+        print("Starting knowledge base ingestion...")
+    
+        count = ingest(settings)
+    
+        print(f"Successfully indexed {count} chunks.")
