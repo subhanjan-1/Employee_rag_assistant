@@ -59,10 +59,13 @@ def ingest(
 
     return len(chunks)
 if __name__ == "__main__":
-        settings = Settings()
-    
-        print("Starting knowledge base ingestion...")
-    
-        count = ingest(settings)
-    
-        print(f"Successfully indexed {count} chunks.")
+    settings = Settings.from_env()
+
+    print("Starting knowledge base ingestion...")
+
+    count = ingest(settings)
+
+    print(f"Successfully indexed {count} chunks.")
+    print(f"Knowledge directory: {settings.knowledge_dir}")
+    print(f"Vector backend: {settings.vector_backend}")
+    print(f"Collection: {settings.collection_name}")
